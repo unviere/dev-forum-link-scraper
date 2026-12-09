@@ -1,6 +1,6 @@
 {
   "defaultData": {
-    "lastUpdated": "2026-12-08T23:00:17.358Z",
+    "lastUpdated": "2026-12-09T09:21:48.846Z",
     "chalanceInfo": {
       "1": {
         "fullName": "Inspire 2026",
@@ -250,6 +250,32 @@
       }
     },
     "4": {
+      "placeID": "109095501650701",
+      "universeID": 9275594410,
+      "gameData": {
+        "title": "Hide and Seek Prop Hunt",
+        "description": "\"Hide and Seek Prop Hunt\" is a crazy combination of Hide And Seek and Prop Hunt!\n\n\n🔎 SEEKERS: Take your blasters and explore map trying to find all hiders! Be cautious — they could be anywhere!\n📦 HIDERS: Morph into props and hide as well as you can! Create chaos with clones of yourself to confuse seekers!\n\n🪙 Collect coins to buy new blasters!\n❤️ Like, favorite our game and join our group to get free blaster!\n\n\nTags: Hide and Seek, Prop Hunt, FPS, Knife, Hide N Seek, Hide and Die, Seekers, Hiders, Hide as props, Hide & Seek",
+        "stats": {
+          "Playing": 0,
+          "Visits": 1837521,
+          "Favorited": 18662
+        },
+        "attributes": {
+          "Created": "2025-11-30T20:30:51.477Z",
+          "Updated": "2026-01-08T19:50:26.563Z",
+          "Genre": "All",
+          "GenreNew": "Party & Casual",
+          "SubGenreNew": "Childhood Game",
+          "MaxPlayers": 10
+        },
+        "Creator": {
+          "Name": "Mashkov Studio",
+          "ID": 1013803480,
+          "Type": "Group"
+        }
+      }
+    },
+    "5": {
       "placeID": "111852446316315",
       "universeID": 8393905403,
       "gameData": {
@@ -275,7 +301,7 @@
         }
       }
     },
-    "5": {
+    "6": {
       "placeID": "115968706263751",
       "universeID": 9064069072,
       "gameData": {
@@ -283,7 +309,7 @@
         "description": "Welcome to Arcane City. Everything seems perfect, and your daily routine is set. \n\n💡 Keep the lights on.\n💰 Work and earn money.\n🏠 Talk with your Neighbors. \n🗺️ Explore and Survive.\n\nCan you Act Normal for 30 Days?\n\n@KARISSTUDIO",
         "stats": {
           "Playing": 0,
-          "Visits": 4840,
+          "Visits": 4842,
           "Favorited": 34
         },
         "attributes": {
@@ -301,7 +327,7 @@
         }
       }
     },
-    "6": {
+    "7": {
       "placeID": "128556531191609",
       "universeID": 9818454583,
       "gameData": {
@@ -309,8 +335,8 @@
         "description": "No description",
         "stats": {
           "Playing": 0,
-          "Visits": 121438,
-          "Favorited": 667
+          "Visits": 121497,
+          "Favorited": 668
         },
         "attributes": {
           "Created": "2026-03-01T10:32:13.553Z",
@@ -327,7 +353,7 @@
         }
       }
     },
-    "7": {
+    "8": {
       "placeID": "79714560360676",
       "universeID": 10322389217,
       "gameData": {
@@ -353,7 +379,7 @@
         }
       }
     },
-    "8": {
+    "9": {
       "placeID": "119862296775112",
       "universeID": 10604993972,
       "gameData": {
@@ -379,7 +405,7 @@
         }
       }
     },
-    "9": {
+    "10": {
       "placeID": "86920846192804",
       "universeID": 10608216398,
       "gameData": {
@@ -405,7 +431,7 @@
         }
       }
     },
-    "10": {
+    "11": {
       "placeID": "133798772609369",
       "universeID": 10605104429,
       "gameData": {
@@ -431,7 +457,7 @@
         }
       }
     },
-    "11": {
+    "12": {
       "placeID": "75829642679597",
       "universeID": 10605101858,
       "gameData": {
@@ -457,7 +483,7 @@
         }
       }
     },
-    "12": {
+    "13": {
       "placeID": "95808028179976",
       "universeID": 10605845580,
       "gameData": {
@@ -465,7 +491,7 @@
         "description": "Welcome to DEEPER! 🌊\n\n💎 Dive into the dark ocean and see how deep your crew can survive!\n🦑 Defend your submarine from terrifying deep-sea monsters!\n\n🔧 Keep your submarine running by repairing broken machines on the fly!\n💥 Man the turrets and blast incoming threats before they destroy the Reactor!\n\n🚩 Can you reach 10,000m of depth?\n\n[⚠️This game was made in 3 days solely for the Roblox Inspire 2026 Challenge⚠️]\n\nMade completely from scratch, using zero asset packs and only our OMECS Framework\n\nWinning is just the beginning!",
         "stats": {
           "Playing": 0,
-          "Visits": 1045,
+          "Visits": 1046,
           "Favorited": 58
         },
         "attributes": {
@@ -483,7 +509,7 @@
         }
       }
     },
-    "13": {
+    "14": {
       "placeID": "137662887642731",
       "universeID": 10606718272,
       "gameData": {
@@ -509,7 +535,7 @@
         }
       }
     },
-    "14": {
+    "15": {
       "placeID": "90688811342792",
       "universeID": 10605081315,
       "gameData": {
@@ -517,7 +543,7 @@
         "description": "GET TO THE PRECIOUS TREASURE TO WIN.\n\nConcept, Art, Models, Animations, Items by Casiopaper\nMusic by River347\nUI by Cheezboy27 and Casiopaper\nMap Code by blankname\nMap Designs by snailbugs, Casiopaper, Cheezboy27 and River347",
         "stats": {
           "Playing": 0,
-          "Visits": 1315,
+          "Visits": 1316,
           "Favorited": 90
         },
         "attributes": {
@@ -535,7 +561,7 @@
         }
       }
     },
-    "15": {
+    "16": {
       "placeID": "107782103290120",
       "universeID": 10605288408,
       "gameData": {
@@ -561,7 +587,7 @@
         }
       }
     },
-    "16": {
+    "17": {
       "placeID": "81849861472714",
       "universeID": 10610947419,
       "gameData": {
@@ -587,7 +613,7 @@
         }
       }
     },
-    "17": {
+    "18": {
       "placeID": "101536639050316",
       "universeID": 10605116123,
       "gameData": {
@@ -613,7 +639,7 @@
         }
       }
     },
-    "18": {
+    "19": {
       "placeID": "96053109871727",
       "universeID": 10624918521,
       "gameData": {
@@ -639,7 +665,7 @@
         }
       }
     },
-    "19": {
+    "20": {
       "placeID": "136769415066723",
       "universeID": 10620898609,
       "gameData": {
@@ -665,7 +691,7 @@
         }
       }
     },
-    "20": {
+    "21": {
       "placeID": "71753951054905",
       "universeID": 10605177990,
       "gameData": {
@@ -691,7 +717,7 @@
         }
       }
     },
-    "21": {
+    "22": {
       "placeID": "97463153534674",
       "universeID": 10605046792,
       "gameData": {
@@ -699,8 +725,8 @@
         "description": "🚋 TERMINUS 🚋 \n\nPut your survival skills to the test and try your best to escape this seemingly infinite train that will throw anything at you to ensure you don't. Features 6 unique entities, 45 upgrades, 32 room types, and INFINITE FUN!\n\nSubmission for ROBLOX Inspire 2026 Challenge, Made by:\n@LiamGame09\n@forleaveFR\n@Goober_ish\n@minecoiiiFR\n@DDkreep\n\nCredits:\nProgramSquid - Mesh Shape Pack V2\nbhristt - bezier curve module\nuglyburger0 and littlebird78 - MaterialFootsteps module\nsaythrts - Mega Pack vfx textures\nsleitnick - Camera Shaker and Observers\nloleris - ReplicaService and ProfileService\ncosmicalnight - Cosmics Textures",
         "stats": {
           "Playing": 0,
-          "Visits": 70206,
-          "Favorited": 2422
+          "Visits": 70267,
+          "Favorited": 2427
         },
         "attributes": {
           "Created": "2026-07-31T17:45:48.068Z",
@@ -717,7 +743,7 @@
         }
       }
     },
-    "22": {
+    "23": {
       "placeID": "133005241166013",
       "universeID": 10605084555,
       "gameData": {
@@ -743,7 +769,7 @@
         }
       }
     },
-    "23": {
+    "24": {
       "placeID": "119485125654809",
       "universeID": 10604888954,
       "gameData": {
@@ -769,7 +795,7 @@
         }
       }
     },
-    "24": {
+    "25": {
       "placeID": "131688946046191",
       "universeID": 10604933226,
       "gameData": {
@@ -795,7 +821,7 @@
         }
       }
     },
-    "25": {
+    "26": {
       "placeID": "123988749324978",
       "universeID": 10605194026,
       "gameData": {
@@ -821,7 +847,7 @@
         }
       }
     },
-    "26": {
+    "27": {
       "placeID": "89003007710021",
       "universeID": 10605015023,
       "gameData": {
@@ -847,7 +873,7 @@
         }
       }
     },
-    "27": {
+    "28": {
       "placeID": "137562670585517",
       "universeID": 10604955055,
       "gameData": {
@@ -873,7 +899,7 @@
         }
       }
     },
-    "28": {
+    "29": {
       "placeID": "125713640371503",
       "universeID": 10604873100,
       "gameData": {
@@ -899,7 +925,7 @@
         }
       }
     },
-    "29": {
+    "30": {
       "placeID": "121650328981387",
       "universeID": 10604873530,
       "gameData": {
@@ -925,7 +951,7 @@
         }
       }
     },
-    "30": {
+    "31": {
       "placeID": "76434952473519",
       "universeID": 10618615373,
       "gameData": {
@@ -951,7 +977,7 @@
         }
       }
     },
-    "31": {
+    "32": {
       "placeID": "70520680961372",
       "universeID": 10606555483,
       "gameData": {
@@ -977,7 +1003,7 @@
         }
       }
     },
-    "32": {
+    "33": {
       "placeID": "108023342576232",
       "universeID": 10606523880,
       "gameData": {
@@ -1003,7 +1029,7 @@
         }
       }
     },
-    "33": {
+    "34": {
       "placeID": "118489627855069",
       "universeID": 10619917993,
       "gameData": {
@@ -1029,7 +1055,7 @@
         }
       }
     },
-    "34": {
+    "35": {
       "placeID": "107323562653398",
       "universeID": 10620160199,
       "gameData": {
@@ -1037,7 +1063,7 @@
         "description": "Trapped in an endless battle, each defeat brings you closer to the truth.\n\nCreated in under 3 days by xMoon Games Studio for the Roblox Inspire 2026 Game Jam!\n\nTheme: Winning is just the beginning.\n",
         "stats": {
           "Playing": 0,
-          "Visits": 52,
+          "Visits": 53,
           "Favorited": 1
         },
         "attributes": {
@@ -1055,7 +1081,7 @@
         }
       }
     },
-    "35": {
+    "36": {
       "placeID": "101149002151532",
       "universeID": 10605954777,
       "gameData": {
@@ -1081,7 +1107,7 @@
         }
       }
     },
-    "36": {
+    "37": {
       "placeID": "74647010028849",
       "universeID": 10605168999,
       "gameData": {
@@ -1107,7 +1133,7 @@
         }
       }
     },
-    "37": {
+    "38": {
       "placeID": "132250331593600",
       "universeID": 10609685883,
       "gameData": {
@@ -1133,7 +1159,7 @@
         }
       }
     },
-    "38": {
+    "39": {
       "placeID": "79697749790284",
       "universeID": 10604886479,
       "gameData": {
@@ -1159,7 +1185,7 @@
         }
       }
     },
-    "39": {
+    "40": {
       "placeID": "125455973640188",
       "universeID": 10604883640,
       "gameData": {
@@ -1185,7 +1211,7 @@
         }
       }
     },
-    "40": {
+    "41": {
       "placeID": "135048628869196",
       "universeID": 10605021729,
       "gameData": {
@@ -1211,7 +1237,7 @@
         }
       }
     },
-    "41": {
+    "42": {
       "placeID": "139735395875311",
       "universeID": 10606601930,
       "gameData": {
@@ -1237,7 +1263,7 @@
         }
       }
     },
-    "42": {
+    "43": {
       "placeID": "114656592694604",
       "universeID": 10611167786,
       "gameData": {
@@ -1263,7 +1289,7 @@
         }
       }
     },
-    "43": {
+    "44": {
       "placeID": "118125579554554",
       "universeID": 10605136277,
       "gameData": {
@@ -1289,7 +1315,7 @@
         }
       }
     },
-    "44": {
+    "45": {
       "placeID": "92857028100686",
       "universeID": 10610833310,
       "gameData": {
@@ -1315,7 +1341,7 @@
         }
       }
     },
-    "45": {
+    "46": {
       "placeID": "73897904604072",
       "universeID": 10605842309,
       "gameData": {
@@ -1341,7 +1367,7 @@
         }
       }
     },
-    "46": {
+    "47": {
       "placeID": "73586926783728",
       "universeID": 10611723627,
       "gameData": {
@@ -1367,7 +1393,7 @@
         }
       }
     },
-    "47": {
+    "48": {
       "placeID": "90919263926914",
       "universeID": 10604887293,
       "gameData": {
@@ -1393,7 +1419,7 @@
         }
       }
     },
-    "48": {
+    "49": {
       "placeID": "107250350053534",
       "universeID": 10605493729,
       "gameData": {
@@ -1419,7 +1445,7 @@
         }
       }
     },
-    "49": {
+    "50": {
       "placeID": "122152923601522",
       "universeID": 10604882529,
       "gameData": {
@@ -1445,7 +1471,7 @@
         }
       }
     },
-    "50": {
+    "51": {
       "placeID": "88181496932976",
       "universeID": 10604904100,
       "gameData": {
@@ -1471,7 +1497,7 @@
         }
       }
     },
-    "51": {
+    "52": {
       "placeID": "84150243341593",
       "universeID": 10605141143,
       "gameData": {
@@ -1497,7 +1523,7 @@
         }
       }
     },
-    "52": {
+    "53": {
       "placeID": "72196580360926",
       "universeID": 10605149080,
       "gameData": {
@@ -1523,7 +1549,7 @@
         }
       }
     },
-    "53": {
+    "54": {
       "placeID": "122247138101359",
       "universeID": 10609048836,
       "gameData": {
@@ -1549,7 +1575,7 @@
         }
       }
     },
-    "54": {
+    "55": {
       "placeID": "131147328200317",
       "universeID": 10605384525,
       "gameData": {
@@ -1575,7 +1601,7 @@
         }
       }
     },
-    "55": {
+    "56": {
       "placeID": "135479102376696",
       "universeID": 10604889008,
       "gameData": {
@@ -1601,7 +1627,7 @@
         }
       }
     },
-    "56": {
+    "57": {
       "placeID": "120438990154850",
       "universeID": 10604996435,
       "gameData": {
@@ -1627,7 +1653,7 @@
         }
       }
     },
-    "57": {
+    "58": {
       "placeID": "93310761674958",
       "universeID": 10605183085,
       "gameData": {
@@ -1653,7 +1679,7 @@
         }
       }
     },
-    "58": {
+    "59": {
       "placeID": "105910044817126",
       "universeID": 10604878774,
       "gameData": {
@@ -1679,7 +1705,7 @@
         }
       }
     },
-    "59": {
+    "60": {
       "placeID": "90370462950341",
       "universeID": 10624615756,
       "gameData": {
@@ -1705,7 +1731,7 @@
         }
       }
     },
-    "60": {
+    "61": {
       "placeID": "126513378316706",
       "universeID": 10606659021,
       "gameData": {
@@ -1731,7 +1757,7 @@
         }
       }
     },
-    "61": {
+    "62": {
       "placeID": "95653441053985",
       "universeID": 10605616493,
       "gameData": {
@@ -1757,7 +1783,7 @@
         }
       }
     },
-    "62": {
+    "63": {
       "placeID": "97213105541473",
       "universeID": 10604882605,
       "gameData": {
@@ -1783,7 +1809,7 @@
         }
       }
     },
-    "63": {
+    "64": {
       "placeID": "113085905588159",
       "universeID": 10625256646,
       "gameData": {
@@ -1809,7 +1835,7 @@
         }
       }
     },
-    "64": {
+    "65": {
       "placeID": "122538720405277",
       "universeID": 10604903854,
       "gameData": {
@@ -1835,7 +1861,7 @@
         }
       }
     },
-    "65": {
+    "66": {
       "placeID": "100338044289825",
       "universeID": 10623235477,
       "gameData": {
@@ -1861,7 +1887,7 @@
         }
       }
     },
-    "66": {
+    "67": {
       "placeID": "104801453275475",
       "universeID": 10607200185,
       "gameData": {
@@ -1887,7 +1913,7 @@
         }
       }
     },
-    "67": {
+    "68": {
       "placeID": "127735170842102",
       "universeID": 10622500847,
       "gameData": {
@@ -1913,7 +1939,7 @@
         }
       }
     },
-    "68": {
+    "69": {
       "placeID": "79854968459434",
       "universeID": 10607300109,
       "gameData": {
@@ -1939,7 +1965,7 @@
         }
       }
     },
-    "69": {
+    "70": {
       "placeID": "92255117666389",
       "universeID": 10605927803,
       "gameData": {
@@ -1965,7 +1991,7 @@
         }
       }
     },
-    "70": {
+    "71": {
       "placeID": "126225422685082",
       "universeID": 10604969858,
       "gameData": {
@@ -1991,7 +2017,7 @@
         }
       }
     },
-    "71": {
+    "72": {
       "placeID": "100424379917700",
       "universeID": 10609884865,
       "gameData": {
@@ -2017,7 +2043,7 @@
         }
       }
     },
-    "72": {
+    "73": {
       "placeID": "86779783952631",
       "universeID": 10618456850,
       "gameData": {
@@ -2043,7 +2069,7 @@
         }
       }
     },
-    "73": {
+    "74": {
       "placeID": "135227299978243",
       "universeID": 10605395797,
       "gameData": {
@@ -2069,7 +2095,7 @@
         }
       }
     },
-    "74": {
+    "75": {
       "placeID": "115946489752482",
       "universeID": 10605284219,
       "gameData": {
@@ -2095,7 +2121,7 @@
         }
       }
     },
-    "75": {
+    "76": {
       "placeID": "89091325578666",
       "universeID": 10605055501,
       "gameData": {
@@ -2121,7 +2147,7 @@
         }
       }
     },
-    "76": {
+    "77": {
       "placeID": "117799288965395",
       "universeID": 10605002869,
       "gameData": {
@@ -2147,7 +2173,7 @@
         }
       }
     },
-    "77": {
+    "78": {
       "placeID": "118574219861232",
       "universeID": 10604868037,
       "gameData": {
@@ -2173,7 +2199,7 @@
         }
       }
     },
-    "78": {
+    "79": {
       "placeID": "111931619451323",
       "universeID": 8850545489,
       "gameData": {
@@ -2199,7 +2225,7 @@
         }
       }
     },
-    "79": {
+    "80": {
       "placeID": "129003635663121",
       "universeID": 10604916274,
       "gameData": {
@@ -4003,7 +4029,7 @@
         "description": "A short visual novel style game about a first contact story.\n\nYou are Tom, a young man who works in a science lab. One day, your boss and best friend capture an alien. She's helpless in this situation. Help her find freedom.\n\nAll 3D models in this game were found in the toolbox of Roblox Studio. Background music created by DistrokidOfficial.",
         "stats": {
           "Playing": 0,
-          "Visits": 244,
+          "Visits": 245,
           "Favorited": 13
         },
         "attributes": {
@@ -5541,7 +5567,7 @@
         "description": "Welcome to the world, Choop.\n \nLight work is a puzzle-platformer set in a post apocalyptic ice-age, you are here to save this world from the cold, with the light as your tool.\n \nMade for the Inspire 2025 Challenge and winner of the Best Technical Quality category!\n \nCredits: \n \nCrystalflxme: Programming, Building\nPotenchill: Programming, Building\nSheenyo: Modeling, Building, Composing, Art\nRox_N_Roll: Modeling, Building, Art\napoll3r: Art\nLocalization Support: HUFS LUDUS",
         "stats": {
           "Playing": 0,
-          "Visits": 131839,
+          "Visits": 131847,
           "Favorited": 18236
         },
         "attributes": {
@@ -6086,8 +6112,8 @@
         "title": "Operation Clogged Liberty",
         "description": "INSPIRE 2025 WINNER:🏆Best Overall Experience\nhttps://devforum.roblox.com/t/inspire-2025-challenge/3860029\nProject created in 86 hours for the Inspire 2025 Gamejam contest.\nThis is the full game, time of completion is between 15-30 minutes\n\n@Fabuss254 - Programmer\n@Friizti - Lead 3D Animator, Voice actor\n@kenami - UI Animator/Code, Additional Animator\n@GamaLowOff - Modeling, Lead Assets\n@EternityReality - Modeling, Lead Map\nwe own none of the SFX used in this project\n\nWSAD - Move\nC/CTRL - Sneak\nShift - Run\nE - Interact\nQ - Grapple\nP - Enable/Disable Godmode (cheat mode to complete the game faster)",
         "stats": {
-          "Playing": 0,
-          "Visits": 62997,
+          "Playing": 1,
+          "Visits": 62998,
           "Favorited": 5502
         },
         "attributes": {
@@ -6399,7 +6425,7 @@
         "description": "Made for Roblox Inspire 2025 \n\nMarcelliouZ - Main Dev, Scripter\nabema_43 - Modeller\ndani_84722 - Builder\nandrey53549 - Builder, Editor\n\n\n\n",
         "stats": {
           "Playing": 0,
-          "Visits": 80,
+          "Visits": 81,
           "Favorited": 4
         },
         "attributes": {
@@ -6580,9 +6606,9 @@
         "title": "Armless Detective",
         "description": "You lost both your arms in a tragic accident at your factory, but you've now been employed to work as a detective - an Armless Detective! Use your magic hat to assist you in your investigations, and bring justice to Robloxia!\n\nThird place winner for the 'Best Technical Quality' category of the ROBLOX Inspire 2025 Challenge\n\nJoin our group for a free face cosmetic! https://www.roblox.com/communities/946378404/Top-of-The-Barrel#!/about\n\nMade by:\n@LiamGame09\n@forleaveFR\n@Goober_ish\n@minecoiiiFR\n@kylecat11\n\nCredits:\nloleris - ReplicaService & ProfileService\nsleitnick - RbxUtil\nScarious, dthecoolest, iGottic - R6 IK Procedural Footplanting Module",
         "stats": {
-          "Playing": 28,
-          "Visits": 81894100,
-          "Favorited": 247649
+          "Playing": 14,
+          "Visits": 81896836,
+          "Favorited": 247641
         },
         "attributes": {
           "Created": "2025-08-09T23:27:09.127Z",
@@ -8767,7 +8793,7 @@
         "description": ">Incoming transmission...\n\nYou used to be free to spawn anywhere... but ever since that system was enabled, you've become a prisoner in a harsh and oppressive complex. \nWill you succumb to the endless cycle, or will you find a way to break it?\n\nRoblox Developer Challenge 2025 submission\n\nCreated by atone404 and Ringularity\n\nInspired by Portal and The Stanley Parable",
         "stats": {
           "Playing": 0,
-          "Visits": 2274,
+          "Visits": 2278,
           "Favorited": 39
         },
         "attributes": {
@@ -10821,7 +10847,7 @@
         "description": "reason 2 die epic edition is a zombie shooter where u have a reason to survive\nthis game's version is version 15 from the og\n\nthis game is in the process of converting to FE",
         "stats": {
           "Playing": 0,
-          "Visits": 2242,
+          "Visits": 2243,
           "Favorited": 113
         },
         "attributes": {
@@ -10976,9 +11002,9 @@
         "title": "Let Him Go",
         "description": "\"And waking up again, this cycle repeats itself time after time.\nStop the feeling, overcome it, and let go. Can you handle it?\"\n\nA short psychological story about loss and empathy\n\n[CREDITS]\nFounder: Foxbox226\nDevelopers: Marat198017, 1Maks_Play, Alinnaria, rrxllx, OSG3141\n\nWARNING | Game will contain vivid images and sharp unrecognizable sounds, scenes of violence and a demonstration of blood.",
         "stats": {
-          "Playing": 90,
-          "Visits": 23927830,
-          "Favorited": 765865
+          "Playing": 49,
+          "Visits": 23932150,
+          "Favorited": 765973
         },
         "attributes": {
           "Created": "2024-11-25T12:20:47.987Z",
@@ -11317,7 +11343,7 @@
         "description": "Winner of the \"Most Engaging Experience\" category in the Unite 2024 Challenge.\n\nCreated for the Unite 2024 Challenge with the theme \"There is Only One Rule.\"\n\nYou are a brave cube in a strange world of odd balls, particularly challenged by a yellow one that undergoes mitosis each time it bounces. ENGAGE in fast-paced, hack n' slash combat with your trusty blade. Combo and BLAST your way through hoards of various genetic mutations. In order to survive, there is only one rule... do not fall off the platform!",
         "stats": {
           "Playing": 0,
-          "Visits": 1522,
+          "Visits": 1524,
           "Favorited": 29
         },
         "attributes": {
@@ -11423,7 +11449,7 @@
         "description": "😃Thank you to all the supporters who helped test the game before the game went into Alpha! 😃\n\n💡You are part of a group of eight tasked with repairing an underground plaza located in the middle of a dense forest. Ride an elevator that plummets down deep into the plaza, and start repairs on all the broken machines on each randomly-generated floors!💡\n\n💎Gather up some crystals, radiant crystals, and maybe even some rarer bizarre dusts that can be exchanged for new characters or different skins!💎\n\n🧟‍♀️Be careful! Since the plaza hasn't been touched in ages, there might be entities lurking beneath the surface that will attack you on sight! Failing a machine is not recommended either!🧟‍♀️\n\n🌠Choose between 6 different types of characters to play as, each with their own unique stats!🌠\n\n🔽How deep can you go? The farthest floor ever was floor 39!🔽\n\n🌸HEAVILY inspired by Dandy's World!🌸\n\n🐛Found a pesky bug? Report it to Flashbolt Studios!🐛\n\n",
         "stats": {
           "Playing": 0,
-          "Visits": 2253,
+          "Visits": 2256,
           "Favorited": 23
         },
         "attributes": {
@@ -12567,7 +12593,7 @@
         "description": "[GAME WAS RECODED POST GAME JAM TO FIX BUGS, PLEASE REPORT ANY NEW BUGS FOUND]\n\nOrtho Games presents Fangs and Ferns, a fun, silly, stylized rogue-like race against time as a gardening vampire on his quest to secure enough money before a sought-after ring goes off sale.\n\nSHORT TUTORIAL:\nGet a pot and put it down on the ground, go back and get the seed bag, walk back over to your pot, and hold E to select a seed (you start with 3).  Water and care for the seed until it grows and harvest it before it dies! Avoid the sunlight and visit the shop at night to make your fortune.\n\nThis game was a game jam game made for the Inspire 2024 game jam.\nTheme: Time Is Your Enemy\nTime Limit: 72 Hours\n\nCredits:\nDylWithlt & Robo - Scripting & Various Assistance\n2T_ye & CanyonJack - Modelers & Builders\ndodman531 - Voice Acting, UI & Animations\nVesp_Ithon - Post Game jam Recoding",
         "stats": {
           "Playing": 0,
-          "Visits": 14251,
+          "Visits": 14254,
           "Favorited": 959
         },
         "attributes": {
@@ -13010,7 +13036,7 @@
         "stats": {
           "Playing": 0,
           "Visits": 27201555,
-          "Favorited": 381808
+          "Favorited": 381806
         },
         "attributes": {
           "Created": "2015-06-03T23:54:29.08Z",
@@ -13713,7 +13739,7 @@
         "description": "Psychis.\nIt means \"SOUL\" in Greek.\n\nKeybinds: They are listed in-game in the options tab within the main menu. \n\nPsychis is currently in its revamp stage. Let us know about any bugs if they come up.",
         "stats": {
           "Playing": 0,
-          "Visits": 1873844,
+          "Visits": 1873854,
           "Favorited": 29760
         },
         "attributes": {
@@ -14050,9 +14076,9 @@
         "title": "Prototype",
         "description": "Welcome to my brand new game :D !!!!\nBest game of 2024 now in early development.\nCome Test out the game!! New FEATURES!!!\n____________________________________\n(Previously known as Game [W.I.P.])\n(This game has 2 Endings)\n(This game was made for RDC:2024  In 48 hours)\nTheme: Unexpected Development\n\nCredits\n_____________________________________\n- Accessibility Updates - ItzMrRatzP\n- Code by: DylWithIt, Robogojo, Dodman531\n- GUI and voice acting by: Dodman531\n- All Models, Textures & Map by: 2Tye\n\nPremade Assets\n- Sounds provided by the Roblox toolbox  (Roblox)\n- Character animations (Robo & Dod)\n- The sound bob makes and reset sound (Dodman531)\n- Parts of the parkour system (Robo)\n- The Ortho Games Framework (By Ortho Games)",
         "stats": {
-          "Playing": 17,
-          "Visits": 4879347,
-          "Favorited": 178537
+          "Playing": 13,
+          "Visits": 4881490,
+          "Favorited": 178623
         },
         "attributes": {
           "Created": "2024-01-27T00:43:12.897Z",
@@ -14259,7 +14285,7 @@
         "description": "2024 Roblox GameJam \"Unexpected Development\" Entry.\n\n[ RGB ] - Switch through 4 modes of vision, Normal, Red, Green and Blue.",
         "stats": {
           "Playing": 0,
-          "Visits": 555,
+          "Visits": 556,
           "Favorited": 39
         },
         "attributes": {
@@ -18343,8 +18369,8 @@
         "description": "Controls:\nQ switch dimension\nY Reset\nH Inspect weapon\nHold down mouse button to shoot\n\n(This is only a demo for chapter 1)\n- Huge Thank you to  ItzMrRatzP For updating this game to support mobile and console!\n\nGame Constraints: \n-This was was made in 10 days for the Roblox 2023 connect challenge. \nThe theme was \"Parallelism\".\nGame Description:\n-The game is a Dimensional FPS where you are tasked with completing various task throughout the facility in order to retrieve someone. Your bullet ricochets every time it hits a panel, and every ricochet causes the bullet to swap to another dimension. \nPINK PAINT on the floor is your FRIEND :D",
         "stats": {
           "Playing": 2,
-          "Visits": 2265634,
-          "Favorited": 75405
+          "Visits": 2265768,
+          "Favorited": 75409
         },
         "attributes": {
           "Created": "2023-07-28T20:04:50.47Z",
@@ -19021,8 +19047,8 @@
         "description": "Mayor of Chain Town was a game created during the 2023 Game Jam on Roblox based on the theme, \"Chain Reaction\". \nCredits:\n\nScripter - RjTheDev\nScripter - supergreatr299\nModeler - teddyraptor5\nBuilder - dinoboy5560\nComposer - Zacchary21\n\nMake sure to join the group on my profile '- Super Studios -'!",
         "stats": {
           "Playing": 0,
-          "Visits": 2835242,
-          "Favorited": 32046
+          "Visits": 2835251,
+          "Favorited": 32044
         },
         "attributes": {
           "Created": "2023-03-17T20:34:06.513Z",
@@ -20713,7 +20739,7 @@
         "description": "A Game Jam Submission\r\n\r\nBy Guard303 and DARKEVATOR",
         "stats": {
           "Playing": 0,
-          "Visits": 2574822,
+          "Visits": 2574827,
           "Favorited": 49346
         },
         "attributes": {
